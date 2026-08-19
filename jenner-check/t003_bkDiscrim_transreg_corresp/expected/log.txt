@@ -1,0 +1,84 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA bankmarketing
+
+NOTE: Processing inline DATALINES (31 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote bankmarketing (29 rows, 26 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSREG data=bankmarketing
+
+NOTE: DATA TableauDisjonctifComplet (29 rows, 34 columns).
+NOTE: PROC TRANSREG completed.
+NOTE: PROC CORRESP data=TableauDisjonctifComplet
+
+NOTE: PROC CORRESP completed.
+NOTE: DATA corespN
+
+
+NOTE: Read 29 rows from corresp.
+NOTE: Wrote corespN (29 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bankmarketingDiscrim
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 29 rows from corespN.
+NOTE: Read 29 rows from bankmarketing.
+NOTE: Wrote bankmarketingDiscrim (29 rows, 31 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC STANDARD data=bankmarketingDiscrim
+
+NOTE: Standardized 29 rows, 3 variables.
+NOTE: PROC DISCRIM data=bankmarketingDiscrimCR method=Normal pool=Yes
+
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   no: 17
+NOTE:   yes: 12
+NOTE: Class Means:
+NOTE:   no: -0.0047, 0.0966, -0.3237, -0.2497
+NOTE:   yes: 0.0247, -0.1369, 0.4586, 0.3537
+NOTE: Resubstitution Error Rate: 0.2414
+NOTE: Cross-Validation Error Rate: 0.4483
+NOTE: Confusion Matrix:
+NOTE:     15    2
+NOTE:      5    7
+NOTE: Classification Results:
+NOTE:   Obs  True Class      Predicted Class  Correct
+NOTE:     1  no              no               Yes
+NOTE:     2  no              no               Yes
+NOTE:     3  no              no               Yes
+NOTE:     4  no              no               Yes
+NOTE:     5  no              no               Yes
+NOTE:     6  yes             yes              Yes
+NOTE:     7  yes             no               No
+NOTE:     8  yes             no               No
+NOTE:     9  yes             no               No
+NOTE:    10  yes             no               No
+NOTE:    11  no              no               Yes
+NOTE:    12  yes             no               No
+NOTE:    13  no              no               Yes
+NOTE:    14  yes             yes              Yes
+NOTE:    15  no              yes              No
+NOTE:    16  yes             yes              Yes
+NOTE:    17  yes             yes              Yes
+NOTE:    18  yes             yes              Yes
+NOTE:    19  yes             yes              Yes
+NOTE:    20  yes             yes              Yes
+NOTE:    21  no              yes              No
+NOTE:    22  no              no               Yes
+NOTE:    23  no              no               Yes
+NOTE:    24  no              no               Yes
+NOTE:    25  no              no               Yes
+NOTE:    26  no              no               Yes
+NOTE:    27  no              no               Yes
+NOTE:    28  no              no               Yes
+NOTE:    29  no              no               Yes
+NOTE: PROC DISCRIM: 29 observations, 5 variables, method=Normal, pool=Yes

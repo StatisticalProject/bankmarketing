@@ -1,0 +1,62 @@
+
+                          The DISCRIM Procedure
+
+      Total Sample Size          29    DF Total              28
+      Variables                   5    DF Within Classes     27
+      Classes                     2
+
+                        Prior Probabilities for Classification
+
+                              no         yes
+
+     Prior                0.5862      0.4138
+     Frequency                17          12
+
+                      Class Level Information for Discriminant Analysis
+
+      no: -0.0047  0.0966  -0.3237  -0.2497
+      yes: 0.0247  -0.1369  0.4586  0.3537
+
+               Classification Summary for Calibration Data: Classification Results
+
+          15     2
+           5     7
+
+      Error Count Estimates for Classification Results
+      Total Error Rate: 0.2414
+
+      Cross-validation Error Rate: 0.4483
+
+      Classification Results for Calibration Data
+
+      Obs  True Class         Classified into    Posterior Probability
+        1  no                   no                 *
+        2  no                   no                 *
+        3  no                   no                 *
+        4  no                   no                 *
+        5  no                   no                 *
+        6  yes                  yes                *
+        7  yes                  no                 
+        8  yes                  no                 
+        9  yes                  no                 
+       10  yes                  no                 
+       11  no                   no                 *
+       12  yes                  no                 
+       13  no                   no                 *
+       14  yes                  yes                *
+       15  no                   yes                
+       16  yes                  yes                *
+       17  yes                  yes                *
+       18  yes                  yes                *
+       19  yes                  yes                *
+       20  yes                  yes                *
+       21  no                   yes                
+       22  no                   no                 *
+       23  no                   no                 *
+       24  no                   no                 *
+       25  no                   no                 *
+       26  no                   no                 *
+       27  no                   no                 *
+       28  no                   no                 *
+       29  no                   no                 *
+

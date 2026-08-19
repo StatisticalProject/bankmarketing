@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_bankmarketing_dataprep_freq",
+  "source_file": "bankmarketing.sas",
+  "source_blob_sha": "5251e99a0d19e89835c5a3ddfb324a0cb8f9d785",
+  "source_commit": "91130b39ea376124864eded9e1886a6db6d7416a",
+  "notes": "DATA step (unknown-value filtering + campaignCat/ageCat/pdaysCat/yInt derivation) and the four PROC FREQ calls from the top of bankmarketing.sas, unchanged. The INFILE \"bank-additional-full.csv\" read was swapped for an inline DATALINES sample (30 rows, same 21-field ';'-delimited layout as the repo's bank-additional-full.csv) so the bundle needs no uploaded data file; one row keeps default=\"unknown\" on purpose to exercise the delete-filter logic."
+}

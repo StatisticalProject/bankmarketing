@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T05:44:00Z",
+  "_captured_run_id": "r_133c7583343148db82cdc79ec2fc47e0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SURVEYSELECT completed.",
+    "NOTE: Multi-output DATA step splits stream into: bktraining bkvalidation",
+    "NOTE: PROC LOGISTIC data=bktraining",
+    "NOTE: SCORE output dataset Logit_File written with 7 observations."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
