@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T05:39:00Z",
+  "_captured_run_id": "r_967d5d0c67bb4e449d0c9026f1b54e52",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES",
+    "NOTE: Wrote bankmarketing (29 rows, 25 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

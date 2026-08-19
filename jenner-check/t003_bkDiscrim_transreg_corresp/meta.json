@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_bkDiscrim_transreg_corresp",
+  "source_file": "bkDiscrim.sas",
+  "source_blob_sha": "cd898233b881161ddd6d42c2c5d5ea08b80b93ce",
+  "source_commit": "91130b39ea376124864eded9e1886a6db6d7416a",
+  "notes": "DATA step + PROC TRANSREG (MCA design coding) + PROC CORRESP + PROC STANDARD + PROC DISCRIM pipeline from bkDiscrim.sas. INFILE swapped for inline DATALINES; CLASS list trimmed to 5 low-cardinality variables (marital/housing/loan/contact/poutcome) for a small sample; ID obsid added to TRANSREG/CORRESP and VAR names the coded columns explicitly (both needed because this engine version requires an ID statement for PROC CORRESP's VAR form and does not populate PROC TRANSREG's &_trgind auto-macro-variable -- see run log / internal tracking, not referenced here); the corresp->corespN step uses SET+WHERE(_TYPE_=\"ROW\") instead of the source's MERGE, because this engine version's CORRESP OUTC= writes _TYPE_ values of ROW/COLUMN rather than the documented OBS/VAR, so the source's WHERE=(_TYPE_='OBS') dataset-option filter matches nothing. Discriminant technique, CLASS/VAR structure, and classification/cross-validation output are unchanged from the source."
+}

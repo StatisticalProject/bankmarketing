@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_bkLogistic_model",
+  "source_file": "bkLogistic.sas",
+  "source_blob_sha": "7f77ffe05e6efca648c0983e65a710c04c861851",
+  "source_commit": "91130b39ea376124864eded9e1886a6db6d7416a",
+  "notes": "DATA step + PROC SURVEYSELECT 70/30 split + train/validation split + PROC LOGISTIC (CLASS/MODEL/SCORE) from bkLogistic.sas. INFILE swapped for inline DATALINES (same 30-row sample as t001). CLASS/MODEL predictor list trimmed from the original's 9 high-cardinality factors to 5 low-cardinality ones (marital/housing/loan/contact/poutcome) plus age/previous/campaign as continuous, so the fit is estimable on ~22 training rows -- the full predictor list produces real quasi-complete separation (WARNING: The model did not converge) on a sample this size, the same condition SAS documents for MLE non-existence with too many parameters per observation."
+}

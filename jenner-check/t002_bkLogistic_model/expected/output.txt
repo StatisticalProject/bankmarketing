@@ -1,0 +1,101 @@
+
+The SURVEYSELECT Procedure
+
+Selection Method     SRS
+Input Data Set       bankmarketing
+Number of Obs Read   29
+Sample Size          22
+Sampling Weight      1.3182
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.BKTRAINING 
+Response Variable          Y               
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        22
+Number of Observations Used        22
+
+            Response Profile            
+     Probability modeled is Y='yes'     
+
+Ordered Value  Y         Total Frequency
+-------------  --------  ---------------
+            1  no                     11
+            2  yes                    11
+
+         Class Level Information         
+
+                        Design Variables
+Class     Value                          
+--------  -----------  --------  --------
+MARITAL   divorced            1         0
+          married             0         1
+          single             -1        -1
+HOUSING   no                  1          
+          yes                -1          
+LOAN      no                  1          
+          yes                -1          
+CONTACT   cellular            1          
+          telephone          -1          
+POUTCOME  failure             1         0
+          nonexistent         0         1
+          success            -1        -1
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          40.349
+-2 Log L     18.349
+SC           52.351
+
+                       Analysis of Maximum Likelihood Estimates                        
+
+Parameter                     DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  -----------  --------  --------  --------------  ---------------  ----------
+Intercept                      1   -0.1813          5.5257           0.0011      0.9738
+AGE                            1    0.0396          0.1381           0.0822      0.7744
+MARITAL    divorced            1    1.3667          1.7650           0.5996      0.4387
+MARITAL    married             1   -0.7635          1.3589           0.3156      0.5742
+HOUSING    no                  1   -0.6482          1.1191           0.3355      0.5624
+LOAN       no                  1   -0.7710          1.2635           0.3724      0.5417
+CONTACT    cellular            1    0.0691          0.6895           0.0101      0.9201
+PREVIOUS                       1   -0.6630          1.3720           0.2335      0.6289
+CAMPAIGN                       1    0.5485          0.6833           0.6443      0.4222
+POUTCOME   failure             1    1.9280          1.6971           1.2906      0.2559
+POUTCOME   nonexistent         1   -2.0665          1.8399           1.2614      0.2614
+
+                           Odds Ratio Estimates                            
+
+                                                 95% Wald Confidence Limits
+Effect                           Point Estimate                            
+-------------------------------  --------------  ------------  ------------
+MARITAL divorced vs single                7.170         0.016      >999.999
+MARITAL married vs single                 0.852         0.007        98.318
+HOUSING no vs yes                         0.274         0.003        21.981
+LOAN no vs yes                            0.214         0.002        30.284
+CONTACT cellular vs telephone             1.148         0.077        17.133
+POUTCOME failure vs success               5.987         0.056       639.746
+POUTCOME nonexistent vs success           0.110        <0.001        21.173
+AGE                                       1.040         0.794         1.364
+PREVIOUS                                  0.515         0.035         7.585
+CAMPAIGN                                  1.731         0.453         6.605
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      92.6  Somers' D     0.851
+Percent Discordant       7.4  Gamma         0.851
+Percent Tied             0.0  Tau-a         0.446
+Pairs                    121  c             0.926
+
